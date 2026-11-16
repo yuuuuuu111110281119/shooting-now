@@ -1,8 +1,8 @@
 {
-  "app_version": "20261107233919",
+  "app_version": "20261116221949",
   "model_count": 252,
-  "updated_at": "2026-11-07T23:39:19+09:00",
-  "updated_display": "2026/11/07 23:39",
+  "updated_at": "2026-11-16T22:19:49+09:00",
+  "updated_display": "2026/11/16 22:19",
   "models": [
     {
       "name": "ALOHA",
@@ -2333,7 +2333,7 @@
       "name": "夏夢うらら",
       "source_folder": "〇夏夢うらら",
       "display_name": "夏夢うらら",
-      "profile_image": "",
+      "profile_image": "shooting_images/夏夢うらら/profile-bd194e6aa8ba25e2.jpg",
       "shoot_count": 2,
       "last_shoot": "2026-10-11",
       "reading": "なつゆめうらら",
@@ -4130,8 +4130,10 @@
       "profile_image": "shooting_images/月森なな/profile-c5ed2b2eaacb3165.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-11-06",
-      "reading": "",
-      "attributes": [],
+      "reading": "つきもりなな",
+      "attributes": [
+        "グラビア"
+      ],
       "achievements": [],
       "birthdate": "",
       "shoots": [
@@ -4141,11 +4143,15 @@
           "event": "フレッシュ撮影会_セッション_dressy",
           "images": [
             "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_1.jpg",
+            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_10.jpg",
             "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_2.jpg",
             "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_3.jpg",
             "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_4.jpg",
             "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_5.jpg",
-            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_6.jpg"
+            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_6.jpg",
+            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_7.jpg",
+            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_8.jpg",
+            "shooting_images/月森なな/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_9.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -7022,7 +7028,7 @@
       "name": "花咲楓香",
       "source_folder": "〇花咲楓香",
       "display_name": "花咲楓香",
-      "profile_image": "",
+      "profile_image": "shooting_images/花咲楓香/profile-edb175e7b5a071c0.jpg",
       "shoot_count": 3,
       "last_shoot": "2026-11-01",
       "reading": "はなさきふうか",
@@ -7036,7 +7042,13 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/花咲楓香/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/花咲楓香/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/花咲楓香/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/花咲楓香/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/花咲楓香/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
