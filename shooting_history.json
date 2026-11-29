@@ -1,8 +1,8 @@
 {
-  "app_version": "20261116221949",
-  "model_count": 252,
-  "updated_at": "2026-11-16T22:19:49+09:00",
-  "updated_display": "2026/11/16 22:19",
+  "app_version": "20261129211527",
+  "model_count": 256,
+  "updated_at": "2026-11-29T21:15:27+09:00",
+  "updated_display": "2026/11/29 21:15",
   "models": [
     {
       "name": "ALOHA",
@@ -460,6 +460,30 @@
           "folder": "20260628_ﾌﾚｯｼｭ撮影会_Booty",
           "date": "2026-06-28",
           "event": "フレッシュ撮影会_Booty",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
+      "name": "ななち",
+      "source_folder": "ななち",
+      "display_name": "ななち",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-19",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
           "images": [],
           "highlights": [],
           "private_images": [],
@@ -1496,8 +1520,8 @@
       "source_folder": "佐藤莉依",
       "display_name": "佐藤莉依",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-07-29",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-19",
       "reading": "さとうりい",
       "attributes": [
         "グラビア"
@@ -1505,6 +1529,16 @@
       "achievements": [],
       "birthdate": "1997-02-05",
       "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20260729_ﾌﾚｯｼｭ撮影会_セッション_ﾒﾀﾙﾋﾛｲﾝ",
           "date": "2026-07-29",
@@ -2561,7 +2595,7 @@
         "グラビア"
       ],
       "achievements": [],
-      "birthdate": "#VALUE!",
+      "birthdate": "",
       "shoots": [
         {
           "folder": "20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～",
@@ -2685,6 +2719,30 @@
       ]
     },
     {
+      "name": "天羽めあり",
+      "source_folder": "天羽めあり",
+      "display_name": "天羽めあり",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-19",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
       "name": "天羽れい",
       "source_folder": "天羽れい",
       "display_name": "天羽れい",
@@ -2720,8 +2778,8 @@
       "source_folder": "天音鈴菜",
       "display_name": "天音鈴菜",
       "profile_image": "shooting_images/天音鈴菜/profile-88c56ca395916532.jpg",
-      "shoot_count": 4,
-      "last_shoot": "2026-11-02",
+      "shoot_count": 5,
+      "last_shoot": "2026-11-19",
       "reading": "あまねすずな",
       "attributes": [
         "グラビア"
@@ -2729,6 +2787,16 @@
       "achievements": [],
       "birthdate": "1997-05-10",
       "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day",
           "date": "2026-11-02",
@@ -4039,6 +4107,30 @@
       ]
     },
     {
+      "name": "日和なの",
+      "source_folder": "日和なの",
+      "display_name": "日和なの",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-19",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
       "name": "星野琴",
       "source_folder": "〇星野琴",
       "display_name": "星野琴",
@@ -4225,8 +4317,8 @@
       "source_folder": "朝比奈りる",
       "display_name": "朝比奈りる",
       "profile_image": "",
-      "shoot_count": 3,
-      "last_shoot": "2026-09-27",
+      "shoot_count": 4,
+      "last_shoot": "2026-11-19",
       "reading": "あさひなりる",
       "attributes": [
         "グラビア"
@@ -4234,6 +4326,16 @@
       "achievements": [],
       "birthdate": "1998-04-01",
       "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20260927_はなまる2026大ﾌﾟｰﾙ撮影会",
           "date": "2026-09-27",
@@ -6287,6 +6389,30 @@
       ]
     },
     {
+      "name": "真田澪",
+      "source_folder": "真田澪",
+      "display_name": "真田澪",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-19",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
+          "date": "2026-11-19",
+          "event": "フレッシュ撮影会_セッション_メタルヒロイン",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
       "name": "矢沢あい",
       "source_folder": "矢沢あい",
       "display_name": "矢沢あい",
@@ -8214,7 +8340,19 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_10.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_11.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_7.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_8.jpg",
+            "shooting_images/高坂琴水/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_9.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
