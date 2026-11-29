@@ -1,23 +1,41 @@
 {
-  "app_version": "20261129211527",
+  "app_version": "20261129214553",
   "model_count": 256,
-  "updated_at": "2026-11-29T21:15:27+09:00",
-  "updated_display": "2026/11/29 21:15",
+  "updated_at": "2026-11-29T21:45:53+09:00",
+  "updated_display": "2026/11/29 21:45",
   "models": [
     {
       "name": "ALOHA",
-      "source_folder": "〇ALOHA",
+      "source_folder": "ALOHA",
       "display_name": "ALOHA",
       "profile_image": "",
-      "shoot_count": 0,
-      "last_shoot": null,
+      "shoot_count": 1,
+      "last_shoot": "2026-11-01",
       "reading": "あろは",
       "attributes": [
         "インフルエンサー"
       ],
       "achievements": [],
       "birthdate": "",
-      "shoots": []
+      "shoots": [
+        {
+          "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "date": "2026-11-01",
+          "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "images": [
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/ALOHA/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
     },
     {
       "name": "AOI",
@@ -630,7 +648,12 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/りこぴん/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/りこぴん/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/りこぴん/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/りこぴん/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -2617,11 +2640,11 @@
     },
     {
       "name": "大森舞美",
-      "source_folder": "〇大森舞美",
+      "source_folder": "大森舞美",
       "display_name": "大森舞美",
       "profile_image": "",
-      "shoot_count": 0,
-      "last_shoot": null,
+      "shoot_count": 1,
+      "last_shoot": "2026-11-01",
       "reading": "おおもりまいみ",
       "attributes": [
         "グラビア"
@@ -2630,7 +2653,25 @@
         "KOURiN/ミスヤングチャンピオン2025 準グランプリ"
       ],
       "birthdate": "2001-12-12",
-      "shoots": []
+      "shoots": [
+        {
+          "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "date": "2026-11-01",
+          "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "images": [
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/大森舞美/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
     },
     {
       "name": "大泉凛",
