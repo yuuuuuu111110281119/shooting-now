@@ -1,8 +1,8 @@
 {
-  "app_version": "20261129214553",
+  "app_version": "20261206224717",
   "model_count": 256,
-  "updated_at": "2026-11-29T21:45:53+09:00",
-  "updated_display": "2026/11/29 21:45",
+  "updated_at": "2026-12-06T22:47:17+09:00",
+  "updated_display": "2026/12/06 22:47",
   "models": [
     {
       "name": "ALOHA",
@@ -4210,8 +4210,8 @@
       "source_folder": "最上ゆに",
       "display_name": "最上ゆに",
       "profile_image": "",
-      "shoot_count": 2,
-      "last_shoot": "2026-10-24",
+      "shoot_count": 3,
+      "last_shoot": "2026-12-05",
       "reading": "もがみゆに",
       "attributes": [
         "グラビア"
@@ -4219,6 +4219,16 @@
       "achievements": [],
       "birthdate": "2001-08-07",
       "shoots": [
+        {
+          "folder": "20261205_第3回ちもっち撮影会",
+          "date": "2026-12-05",
+          "event": "第3回ちもっち撮影会",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261024_第2回ちもっち撮影会",
           "date": "2026-10-24",
@@ -7731,9 +7741,9 @@
       "name": "西原綾美",
       "source_folder": "西原綾美",
       "display_name": "西原綾美",
-      "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-10-11",
+      "profile_image": "shooting_images/西原綾美/profile-14d885fd7cb88c31.jpg",
+      "shoot_count": 2,
+      "last_shoot": "2026-12-05",
       "reading": "にしはらあやみ",
       "attributes": [
         "アイドル"
@@ -7743,6 +7753,16 @@
       ],
       "birthdate": "2026-03-21",
       "shoots": [
+        {
+          "folder": "20261205_smooth撮影会_エフスペ四谷_コサツ",
+          "date": "2026-12-05",
+          "event": "smooth撮影会_エフスペ四谷_コサツ",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津",
           "date": "2026-10-11",
