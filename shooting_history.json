@@ -1,8 +1,8 @@
 {
-  "app_version": "20261213193455",
+  "app_version": "20261213211948",
   "model_count": 256,
-  "updated_at": "2026-12-13T19:34:55+09:00",
-  "updated_display": "2026/12/13 19:34",
+  "updated_at": "2026-12-13T21:19:48+09:00",
+  "updated_display": "2026/12/13 21:19",
   "models": [
     {
       "name": "ALOHA",
@@ -1564,7 +1564,15 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_5.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_6.jpg",
+            "shooting_images/佐藤莉依/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -4227,7 +4235,12 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/日和なの/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/日和なの/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/日和なの/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/日和なの/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -4445,7 +4458,14 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg",
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_5.jpg",
+            "shooting_images/朝比奈りる/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_6.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
