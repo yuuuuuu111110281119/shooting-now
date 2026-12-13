@@ -1,8 +1,8 @@
 {
-  "app_version": "20261206224717",
+  "app_version": "20261213193455",
   "model_count": 256,
-  "updated_at": "2026-12-06T22:47:17+09:00",
-  "updated_display": "2026/12/06 22:47",
+  "updated_at": "2026-12-13T19:34:55+09:00",
+  "updated_display": "2026/12/13 19:34",
   "models": [
     {
       "name": "ALOHA",
@@ -160,7 +160,7 @@
     },
     {
       "name": "miria",
-      "source_folder": "〇miria",
+      "source_folder": "miria",
       "display_name": "miria",
       "profile_image": "",
       "shoot_count": 1,
@@ -176,7 +176,10 @@
           "folder": "20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day",
           "date": "2026-11-02",
           "event": "フレッシュ撮影会_セッション_プロデュース衣装Day",
-          "images": [],
+          "images": [
+            "shooting_images/miria/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_1.jpg",
+            "shooting_images/miria/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -632,7 +635,7 @@
     },
     {
       "name": "りこぴん",
-      "source_folder": "〇りこぴん",
+      "source_folder": "りこぴん",
       "display_name": "りこぴん",
       "profile_image": "",
       "shoot_count": 1,
@@ -879,7 +882,7 @@
     },
     {
       "name": "七海まり",
-      "source_folder": "〇七海まり",
+      "source_folder": "七海まり",
       "display_name": "七海まり",
       "profile_image": "",
       "shoot_count": 3,
@@ -895,7 +898,12 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/七海まり/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/七海まり/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/七海まり/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/七海まり/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -2819,8 +2827,8 @@
       "source_folder": "天音鈴菜",
       "display_name": "天音鈴菜",
       "profile_image": "shooting_images/天音鈴菜/profile-88c56ca395916532.jpg",
-      "shoot_count": 5,
-      "last_shoot": "2026-11-19",
+      "shoot_count": 6,
+      "last_shoot": "2026-11-27",
       "reading": "あまねすずな",
       "attributes": [
         "グラビア"
@@ -2829,10 +2837,43 @@
       "birthdate": "1997-05-10",
       "shoots": [
         {
+          "folder": "20261127_フレッシュ撮影会_コサツ_STUDIO COU6H",
+          "date": "2026-11-27",
+          "event": "フレッシュ撮影会_コサツ_STUDIO COU6H",
+          "images": [
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_1.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_10.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_2.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_3.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_4.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_5.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_6.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_7.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_8.jpg",
+            "shooting_images/天音鈴菜/20261127_フレッシュ撮影会_コサツ_STUDIO COU6H/map_9.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
+        {
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_10.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_11.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_5.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_6.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_7.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_8.jpg",
+            "shooting_images/天音鈴菜/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_9.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -2895,7 +2936,8 @@
           "event": "フレッシュ撮影会_Booty",
           "images": [
             "shooting_images/天音鈴菜/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_1.jpg",
-            "shooting_images/天音鈴菜/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_2.jpg"
+            "shooting_images/天音鈴菜/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_2.jpg",
+            "shooting_images/天音鈴菜/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_3.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -3484,7 +3526,7 @@
     },
     {
       "name": "山崎彩菜",
-      "source_folder": "〇山崎彩菜",
+      "source_folder": "山崎彩菜",
       "display_name": "山崎彩菜",
       "profile_image": "",
       "shoot_count": 1,
@@ -3500,7 +3542,14 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/山崎彩菜/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -3888,8 +3937,8 @@
       "source_folder": "愛Ris",
       "display_name": "愛Ris",
       "profile_image": "shooting_images/愛Ris/profile-ca9a202a606d2b15.jpg",
-      "shoot_count": 2,
-      "last_shoot": "2026-10-11",
+      "shoot_count": 3,
+      "last_shoot": "2026-11-06",
       "reading": "あいりす",
       "attributes": [
         "アイドル"
@@ -3897,6 +3946,21 @@
       "achievements": [],
       "birthdate": "2010-05-21",
       "shoots": [
+        {
+          "folder": "20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy",
+          "date": "2026-11-06",
+          "event": "フレッシュ撮影会_セッション_dressy",
+          "images": [
+            "shooting_images/愛Ris/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_1.jpg",
+            "shooting_images/愛Ris/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_2.jpg",
+            "shooting_images/愛Ris/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_3.jpg",
+            "shooting_images/愛Ris/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_4.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津",
           "date": "2026-10-11",
@@ -5628,7 +5692,7 @@
     },
     {
       "name": "涼野柚陽",
-      "source_folder": "〇涼野柚陽",
+      "source_folder": "涼野柚陽",
       "display_name": "涼野柚陽",
       "profile_image": "",
       "shoot_count": 1,
@@ -5644,7 +5708,10 @@
           "folder": "20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day",
           "date": "2026-11-02",
           "event": "フレッシュ撮影会_セッション_プロデュース衣装Day",
-          "images": [],
+          "images": [
+            "shooting_images/涼野柚陽/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_1.jpg",
+            "shooting_images/涼野柚陽/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -5754,8 +5821,8 @@
       "source_folder": "〇瀬戸なちか",
       "display_name": "瀬戸なちか",
       "profile_image": "shooting_images/瀬戸なちか/profile-c8af9440ecd44e49.jpg",
-      "shoot_count": 1,
-      "last_shoot": "2026-10-04",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-06",
       "reading": "せとなちか",
       "attributes": [
         "グラビア"
@@ -5763,6 +5830,21 @@
       "achievements": [],
       "birthdate": "2003-04-08",
       "shoots": [
+        {
+          "folder": "20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy",
+          "date": "2026-11-06",
+          "event": "フレッシュ撮影会_セッション_dressy",
+          "images": [
+            "shooting_images/瀬戸なちか/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_1.jpg",
+            "shooting_images/瀬戸なちか/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_2.jpg",
+            "shooting_images/瀬戸なちか/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_3.jpg",
+            "shooting_images/瀬戸なちか/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_4.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～",
           "date": "2026-10-04",
@@ -5982,7 +6064,7 @@
     },
     {
       "name": "田中ひなこ",
-      "source_folder": "〇田中ひなこ",
+      "source_folder": "田中ひなこ",
       "display_name": "田中ひなこ",
       "profile_image": "",
       "shoot_count": 1,
@@ -5998,7 +6080,12 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/田中ひなこ/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/田中ひなこ/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/田中ひなこ/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/田中ひなこ/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -6847,7 +6934,7 @@
     },
     {
       "name": "秦綾",
-      "source_folder": "〇秦綾",
+      "source_folder": "秦綾",
       "display_name": "秦綾",
       "profile_image": "",
       "shoot_count": 1,
@@ -6863,7 +6950,16 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_7.jpg",
+            "shooting_images/秦綾/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_8.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7071,7 +7167,7 @@
     },
     {
       "name": "美波那緒",
-      "source_folder": "〇美波那緒(ｱﾙﾃﾐｽの翼)",
+      "source_folder": "美波那緒(ｱﾙﾃﾐｽの翼)",
       "display_name": "美波那緒",
       "profile_image": "shooting_images/美波那緒/profile-018625973c07bf55.jpg",
       "shoot_count": 2,
@@ -7089,7 +7185,15 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg",
+            "shooting_images/美波那緒/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7294,11 +7398,11 @@
     },
     {
       "name": "茜紬うた",
-      "source_folder": "〇茜紬うた",
+      "source_folder": "茜紬うた",
       "display_name": "茜紬うた",
       "profile_image": "",
-      "shoot_count": 0,
-      "last_shoot": null,
+      "shoot_count": 1,
+      "last_shoot": "2026-11-01",
       "reading": "あづみうた",
       "attributes": [
         "グラビア"
@@ -7307,7 +7411,25 @@
         "ミスヤングアニマル2024 グランプリ"
       ],
       "birthdate": "1996-06-24",
-      "shoots": []
+      "shoots": [
+        {
+          "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "date": "2026-11-01",
+          "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "images": [
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/茜紬うた/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
     },
     {
       "name": "萌乃ゆき",
@@ -7645,8 +7767,8 @@
       "source_folder": "藤崎恋",
       "display_name": "藤崎恋",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-09-27",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-01",
       "reading": "ふじさきれん",
       "attributes": [
         "グラビア"
@@ -7657,11 +7779,37 @@
       "birthdate": "",
       "shoots": [
         {
+          "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "date": "2026-11-01",
+          "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
+          "images": [
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_10.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_11.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_12.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_7.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_8.jpg",
+            "shooting_images/藤崎恋/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_9.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
+        {
           "folder": "20260927_はなまる2026大ﾌﾟｰﾙ撮影会",
           "date": "2026-09-27",
           "event": "はなまる2026大プール撮影会",
           "images": [
-            "shooting_images/藤崎恋/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg"
+            "shooting_images/藤崎恋/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg",
+            "shooting_images/藤崎恋/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_2.jpg",
+            "shooting_images/藤崎恋/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_3.jpg",
+            "shooting_images/藤崎恋/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_4.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -7901,7 +8049,7 @@
     },
     {
       "name": "赤枝真琴",
-      "source_folder": "〇赤枝真琴",
+      "source_folder": "赤枝真琴",
       "display_name": "赤枝真琴",
       "profile_image": "",
       "shoot_count": 1,
@@ -7919,7 +8067,15 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_4.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_5.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_6.jpg",
+            "shooting_images/赤枝真琴/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7992,11 +8148,11 @@
     },
     {
       "name": "酒井穂乃香",
-      "source_folder": "〇酒井穂乃香",
+      "source_folder": "酒井穂乃香",
       "display_name": "酒井穂乃香",
       "profile_image": "",
-      "shoot_count": 2,
-      "last_shoot": "2026-11-02",
+      "shoot_count": 3,
+      "last_shoot": "2026-11-06",
       "reading": "さかいほのか",
       "attributes": [
         "グラビア"
@@ -8007,10 +8163,34 @@
       "birthdate": "1996-08-25",
       "shoots": [
         {
+          "folder": "20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy",
+          "date": "2026-11-06",
+          "event": "フレッシュ撮影会_セッション_dressy",
+          "images": [
+            "shooting_images/酒井穂乃香/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_1.jpg",
+            "shooting_images/酒井穂乃香/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_2.jpg",
+            "shooting_images/酒井穂乃香/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_3.jpg",
+            "shooting_images/酒井穂乃香/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_4.jpg",
+            "shooting_images/酒井穂乃香/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_5.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
+        {
           "folder": "20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day",
           "date": "2026-11-02",
           "event": "フレッシュ撮影会_セッション_プロデュース衣装Day",
-          "images": [],
+          "images": [
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_1.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_2.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_3.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_4.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_5.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_6.jpg",
+            "shooting_images/酒井穂乃香/20261102_ﾌﾚｯｼｭ撮影会_セッション_プロデュース衣装Day/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -8245,8 +8425,8 @@
       "source_folder": "〇雪餅羽もえ",
       "display_name": "雪餅羽もえ",
       "profile_image": "shooting_images/雪餅羽もえ/profile-973dc7ff683f1853.jpg",
-      "shoot_count": 1,
-      "last_shoot": "2026-10-04",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-06",
       "reading": "のわんもえ",
       "attributes": [
         "グラビア"
@@ -8254,6 +8434,21 @@
       "achievements": [],
       "birthdate": "2002-01-21",
       "shoots": [
+        {
+          "folder": "20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy",
+          "date": "2026-11-06",
+          "event": "フレッシュ撮影会_セッション_dressy",
+          "images": [
+            "shooting_images/雪餅羽もえ/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_1.jpg",
+            "shooting_images/雪餅羽もえ/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_2.jpg",
+            "shooting_images/雪餅羽もえ/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_3.jpg",
+            "shooting_images/雪餅羽もえ/20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy/map_4.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～",
           "date": "2026-10-04",
@@ -8300,7 +8495,7 @@
     },
     {
       "name": "青山天南",
-      "source_folder": "〇青山天南",
+      "source_folder": "青山天南",
       "display_name": "青山天南",
       "profile_image": "",
       "shoot_count": 1,
@@ -8316,7 +8511,11 @@
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
           "event": "Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
-          "images": [],
+          "images": [
+            "shooting_images/青山天南/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_1.jpg",
+            "shooting_images/青山天南/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_2.jpg",
+            "shooting_images/青山天南/20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会/map_3.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -8383,7 +8582,7 @@
     },
     {
       "name": "高坂琴水",
-      "source_folder": "〇高坂琴水(ｷﾌﾟﾘｽﾓﾙﾎｫ)",
+      "source_folder": "高坂琴水(ｷﾌﾟﾘｽﾓﾙﾎｫ)",
       "display_name": "高坂琴水",
       "profile_image": "",
       "shoot_count": 2,
