@@ -1,8 +1,8 @@
 {
-  "app_version": "20261213211948",
-  "model_count": 256,
-  "updated_at": "2026-12-13T21:19:48+09:00",
-  "updated_display": "2026/12/13 21:19",
+  "app_version": "20261217210356",
+  "model_count": 258,
+  "updated_at": "2026-12-17T21:03:56+09:00",
+  "updated_display": "2026/12/17 21:03",
   "models": [
     {
       "name": "ALOHA",
@@ -345,6 +345,30 @@
       ]
     },
     {
+      "name": "くるみ",
+      "source_folder": "くるみ",
+      "display_name": "くるみ",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-23",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
       "name": "ごみちゃん",
       "source_folder": "〇ごみちゃん",
       "display_name": "ごみちゃん",
@@ -505,7 +529,14 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg",
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_5.jpg",
+            "shooting_images/ななち/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_6.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -638,8 +669,8 @@
       "source_folder": "りこぴん",
       "display_name": "りこぴん",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-11-01",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-23",
       "reading": "りこぴん",
       "attributes": [
         "グラビア"
@@ -647,6 +678,16 @@
       "achievements": [],
       "birthdate": "",
       "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
@@ -2506,8 +2547,8 @@
       "source_folder": "〇夏木のぞみ",
       "display_name": "夏木のぞみ",
       "profile_image": "shooting_images/夏木のぞみ/profile-fad261b5f9f95f6b.jpg",
-      "shoot_count": 1,
-      "last_shoot": "2026-10-11",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-23",
       "reading": "なつきのぞみ",
       "attributes": [
         "グラビア"
@@ -2515,6 +2556,16 @@
       "achievements": [],
       "birthdate": "1999-07-09",
       "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津",
           "date": "2026-10-11",
@@ -2791,7 +2842,11 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/天羽めあり/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/天羽めあり/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/天羽めあり/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -4596,8 +4651,8 @@
       "source_folder": "松下ひめの",
       "display_name": "松下ひめの",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-06-28",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-23",
       "reading": "まつしたひめの",
       "attributes": [
         "グラビア"
@@ -4605,6 +4660,16 @@
       "achievements": [],
       "birthdate": "2003-02-13",
       "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20260628_ﾌﾚｯｼｭ撮影会_Booty",
           "date": "2026-06-28",
@@ -6562,7 +6627,15 @@
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
           "event": "フレッシュ撮影会_セッション_メタルヒロイン",
-          "images": [],
+          "images": [
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_1.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_2.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_3.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_4.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_5.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_6.jpg",
+            "shooting_images/真田澪/20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -6957,8 +7030,8 @@
       "source_folder": "秦綾",
       "display_name": "秦綾",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-11-01",
+      "shoot_count": 2,
+      "last_shoot": "2026-11-23",
       "reading": "はたあや",
       "attributes": [
         "グラビア"
@@ -6966,6 +7039,16 @@
       "achievements": [],
       "birthdate": "2001-02-03",
       "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261101_Queens of Lily in スタジオサンパティック_東京Lily11周年記念撮影会",
           "date": "2026-11-01",
@@ -7074,6 +7157,30 @@
             "shooting_images/笹倉杏/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_1.jpg",
             "shooting_images/笹倉杏/20260628_ﾌﾚｯｼｭ撮影会_Booty/map_2.jpg"
           ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        }
+      ]
+    },
+    {
+      "name": "笹森瑠美",
+      "source_folder": "笹森瑠美",
+      "display_name": "笹森瑠美",
+      "profile_image": "",
+      "shoot_count": 1,
+      "last_shoot": "2026-11-23",
+      "reading": "",
+      "attributes": [],
+      "achievements": [],
+      "birthdate": "",
+      "shoots": [
+        {
+          "folder": "20261123_東京Lily_セッション",
+          "date": "2026-11-23",
+          "event": "東京Lily_セッション",
+          "images": [],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
