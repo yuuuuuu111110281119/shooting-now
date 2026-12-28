@@ -1,8 +1,8 @@
 {
-  "app_version": "20261217210356",
+  "app_version": "20261228213631",
   "model_count": 258,
-  "updated_at": "2026-12-17T21:03:56+09:00",
-  "updated_display": "2026/12/17 21:03",
+  "updated_at": "2026-12-28T21:36:31+09:00",
+  "updated_display": "2026/12/28 21:36",
   "models": [
     {
       "name": "ALOHA",
@@ -4499,9 +4499,9 @@
       "name": "朝比奈りる",
       "source_folder": "朝比奈りる",
       "display_name": "朝比奈りる",
-      "profile_image": "",
-      "shoot_count": 4,
-      "last_shoot": "2026-11-19",
+      "profile_image": "shooting_images/朝比奈りる/profile-7d66b38bb520fe27.jpg",
+      "shoot_count": 5,
+      "last_shoot": "2026-12-20",
       "reading": "あさひなりる",
       "attributes": [
         "グラビア"
@@ -4509,6 +4509,41 @@
       "achievements": [],
       "birthdate": "1998-04-01",
       "shoots": [
+        {
+          "folder": "20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026",
+          "date": "2026-12-20",
+          "event": "Melty撮影会_Melty商事秘密のオフィス撮影会2026",
+          "images": [
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_1.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_10.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_11.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_12.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_13.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_14.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_15.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_16.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_17.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_18.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_19.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_2.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_20.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_21.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_22.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_23.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_24.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_3.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_4.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_5.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_6.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_7.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_8.jpg",
+            "shooting_images/朝比奈りる/20261220_Melty撮影会_Melty商事秘密のオフィス撮影会2026/map_9.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
           "date": "2026-11-19",
@@ -5247,8 +5282,8 @@
       "source_folder": "〇櫻井まち",
       "display_name": "櫻井まち",
       "profile_image": "shooting_images/櫻井まち/profile-b99b3258132c4740.jpg",
-      "shoot_count": 1,
-      "last_shoot": "2026-10-11",
+      "shoot_count": 2,
+      "last_shoot": "2026-12-27",
       "reading": "さくらいまち",
       "attributes": [
         "モデル"
@@ -5256,6 +5291,50 @@
       "achievements": [],
       "birthdate": "2026-05-14",
       "shoots": [
+        {
+          "folder": "20261227_競泳水着横丁_競泳水着撮影会_KYOstudio",
+          "date": "2026-12-27",
+          "event": "競泳水着横丁_競泳水着撮影会_KYOstudio",
+          "images": [
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_1.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_10.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_11.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_12.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_13.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_14.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_15.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_16.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_17.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_18.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_19.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_2.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_20.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_21.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_22.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_23.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_24.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_25.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_26.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_27.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_28.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_29.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_3.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_30.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_31.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_32.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_33.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_4.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_5.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_6.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_7.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_8.jpg",
+            "shooting_images/櫻井まち/20261227_競泳水着横丁_競泳水着撮影会_KYOstudio/map_9.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津",
           "date": "2026-10-11",
@@ -6681,8 +6760,8 @@
       "source_folder": "石原由希",
       "display_name": "石原由希",
       "profile_image": "",
-      "shoot_count": 2,
-      "last_shoot": "2026-08-02",
+      "shoot_count": 3,
+      "last_shoot": "2026-12-19",
       "reading": "いしはらゆき",
       "attributes": [
         "グラビア"
@@ -6691,12 +6770,22 @@
       "birthdate": "1995-08-01",
       "shoots": [
         {
-          "folder": "20260802_ﾌﾚﾝﾄﾞ撮影会",
+          "folder": "20261219_クリスマス撮影会_Le Voyage",
+          "date": "2026-12-19",
+          "event": "クリスマス撮影会_Le Voyage",
+          "images": [],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
+        {
+          "folder": "20260802_ﾌﾚﾝﾄﾞ撮影会_LE CHATEAU",
           "date": "2026-08-02",
-          "event": "フレンド撮影会",
+          "event": "フレンド撮影会_LE CHATEAU",
           "images": [
-            "shooting_images/石原由希/20260802_ﾌﾚﾝﾄﾞ撮影会/map_1.jpg",
-            "shooting_images/石原由希/20260802_ﾌﾚﾝﾄﾞ撮影会/map_2.jpg"
+            "shooting_images/石原由希/20260802_ﾌﾚﾝﾄﾞ撮影会_LE CHATEAU/map_1.jpg",
+            "shooting_images/石原由希/20260802_ﾌﾚﾝﾄﾞ撮影会_LE CHATEAU/map_2.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -7169,13 +7258,30 @@
       "source_folder": "笹森瑠美",
       "display_name": "笹森瑠美",
       "profile_image": "",
-      "shoot_count": 1,
-      "last_shoot": "2026-11-23",
+      "shoot_count": 2,
+      "last_shoot": "2026-12-20",
       "reading": "",
       "attributes": [],
       "achievements": [],
       "birthdate": "",
       "shoots": [
+        {
+          "folder": "20261220_onedrop撮影会",
+          "date": "2026-12-20",
+          "event": "onedrop撮影会",
+          "images": [
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_1.jpg",
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_2.jpg",
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_3.jpg",
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_4.jpg",
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_5.jpg",
+            "shooting_images/笹森瑠美/20261220_onedrop撮影会/map_6.jpg"
+          ],
+          "highlights": [],
+          "private_images": [],
+          "cheki_count": 0,
+          "nude": false
+        },
         {
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
