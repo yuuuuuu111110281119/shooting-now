@@ -1,8 +1,8 @@
 {
-  "app_version": "20261228213631",
+  "app_version": "20261229211934",
   "model_count": 258,
-  "updated_at": "2026-12-28T21:36:31+09:00",
-  "updated_display": "2026/12/28 21:36",
+  "updated_at": "2026-12-29T21:19:34+09:00",
+  "updated_display": "2026/12/29 21:19",
   "models": [
     {
       "name": "ALOHA",
@@ -3838,7 +3838,11 @@
           "event": "はなまる2026大プール撮影会",
           "images": [
             "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg",
-            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_2.jpg"
+            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_2.jpg",
+            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_3.jpg",
+            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_4.jpg",
+            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_5.jpg",
+            "shooting_images/川村あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_6.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -3851,7 +3855,9 @@
           "event": "GスタLEOHEX OFFICIAL COLLECTION",
           "images": [
             "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_1.jpg",
-            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg"
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_3.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_4.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -5693,7 +5699,8 @@
             "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_4.jpg",
             "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_5.jpg",
             "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_6.jpg",
-            "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_7.jpg"
+            "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_7.jpg",
+            "shooting_images/河北あいる/20261011_GｽﾀSPLASH SUMMERすぷさま-Happy Yellow Edition DAY5- in 木更津/map_8.jpg"
           ],
           "highlights": [],
           "private_images": [],
