@@ -1,8 +1,8 @@
 {
-  "app_version": "20261229211934",
-  "model_count": 258,
-  "updated_at": "2026-12-29T21:19:34+09:00",
-  "updated_display": "2026/12/29 21:19",
+  "app_version": "20261231112321",
+  "model_count": 257,
+  "updated_at": "2026-12-31T11:23:21+09:00",
+  "updated_display": "2026/12/31 11:23",
   "models": [
     {
       "name": "ALOHA",
@@ -351,16 +351,21 @@
       "profile_image": "",
       "shoot_count": 1,
       "last_shoot": "2026-11-23",
-      "reading": "",
-      "attributes": [],
+      "reading": "くるみ",
+      "attributes": [
+        "レースクイーン"
+      ],
       "achievements": [],
-      "birthdate": "",
+      "birthdate": "2001-08-06",
       "shoots": [
         {
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/くるみ/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/くるみ/20261123_東京Lily_セッション/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -433,7 +438,7 @@
       "name": "つぶらあい",
       "source_folder": "つぶらあい",
       "display_name": "つぶらあい",
-      "profile_image": "",
+      "profile_image": "shooting_images/つぶらあい/profile-e222251efc4bd0e3.jpg",
       "shoot_count": 3,
       "last_shoot": "2026-07-19",
       "reading": "つぶらあい",
@@ -520,10 +525,12 @@
       "profile_image": "",
       "shoot_count": 1,
       "last_shoot": "2026-11-19",
-      "reading": "",
-      "attributes": [],
+      "reading": "ななち",
+      "attributes": [
+        "グラビア"
+      ],
       "achievements": [],
-      "birthdate": "",
+      "birthdate": "2026-07-24",
       "shoots": [
         {
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
@@ -682,7 +689,10 @@
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/りこぴん/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/りこぴん/20261123_東京Lily_セッション/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -859,7 +869,7 @@
       "name": "一ノ瀬ことね",
       "source_folder": "一ノ瀬ことね",
       "display_name": "一ノ瀬ことね",
-      "profile_image": "",
+      "profile_image": "shooting_images/一ノ瀬ことね/profile-93ca1ab0921cd598.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-19",
       "reading": "いちのせことね",
@@ -1006,9 +1016,9 @@
     },
     {
       "name": "三上もえ",
-      "source_folder": "★三上もえ",
+      "source_folder": "三上もえ",
       "display_name": "三上もえ",
-      "profile_image": "",
+      "profile_image": "shooting_images/三上もえ/profile-bb2de14fe13e9ead.jpg",
       "shoot_count": 2,
       "last_shoot": "2026-08-01",
       "reading": "みかみもえ",
@@ -1023,13 +1033,42 @@
           "date": "2026-08-01",
           "event": "シャングリラス撮影会",
           "images": [
-            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_1.jpg"
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_1.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_10.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_11.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_12.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_2.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_3.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_4.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_5.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_6.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_7.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_8.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/map_9.jpg"
           ],
           "highlights": [],
           "private_images": [
             "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_1.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_10.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_11.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_12.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_13.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_14.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_15.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_16.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_17.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_18.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_19.jpg",
             "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_2.jpg",
-            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_3.jpg"
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_20.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_21.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_3.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_4.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_5.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_6.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_7.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_8.jpg",
+            "shooting_images/三上もえ/20260801_ｼｬﾝｸﾞﾘﾗｽ撮影会/sexy_9.jpg"
           ],
           "cheki_count": 1,
           "nude": true
@@ -1121,7 +1160,7 @@
       "name": "三田悠貴",
       "source_folder": "三田悠貴",
       "display_name": "三田悠貴",
-      "profile_image": "",
+      "profile_image": "shooting_images/三田悠貴/profile-3fc3ce0eae14910c.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "みたゆうき",
@@ -1145,23 +1184,6 @@
           "nude": false
         }
       ]
-    },
-    {
-      "name": "三葉ゆめみ",
-      "source_folder": "〇三葉ゆめみ",
-      "display_name": "三葉ゆめみ",
-      "profile_image": "",
-      "shoot_count": 0,
-      "last_shoot": null,
-      "reading": "みつはゆめみ",
-      "attributes": [
-        "アイドル"
-      ],
-      "achievements": [
-        "ラフティア"
-      ],
-      "birthdate": "2003-02-05",
-      "shoots": []
     },
     {
       "name": "三葉ゆめみ",
@@ -1300,7 +1322,7 @@
       "name": "丸山りさ",
       "source_folder": "丸山りさ",
       "display_name": "丸山りさ",
-      "profile_image": "",
+      "profile_image": "shooting_images/丸山りさ/profile-14cc127aa68a1dda.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "まるやまりさ",
@@ -1414,7 +1436,6 @@
           "highlights": [],
           "private_images": [
             "shooting_images/二宮和香/20260725_プラスワン撮影会/sexy_1.jpg",
-            "shooting_images/二宮和香/20260725_プラスワン撮影会/sexy_10.jpg",
             "shooting_images/二宮和香/20260725_プラスワン撮影会/sexy_2.jpg",
             "shooting_images/二宮和香/20260725_プラスワン撮影会/sexy_3.jpg",
             "shooting_images/二宮和香/20260725_プラスワン撮影会/sexy_4.jpg",
@@ -1469,7 +1490,7 @@
       "name": "仁藤りさ",
       "source_folder": "仁藤りさ",
       "display_name": "仁藤りさ",
-      "profile_image": "",
+      "profile_image": "shooting_images/仁藤りさ/profile-2264a51f67ed4234.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-18",
       "reading": "にとうりさ",
@@ -1520,7 +1541,9 @@
             "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg",
             "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_4.jpg",
             "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_5.jpg",
-            "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_6.jpg"
+            "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_6.jpg",
+            "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_7.jpg",
+            "shooting_images/佐々木ちょこ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_8.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -1638,7 +1661,7 @@
       "name": "佐野なぎさ",
       "source_folder": "佐野なぎさ",
       "display_name": "佐野なぎさ",
-      "profile_image": "",
+      "profile_image": "shooting_images/佐野なぎさ/profile-2dcff1a0a05be56d.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-30",
       "reading": "さのさぎさ",
@@ -1666,7 +1689,7 @@
       "name": "佐野エリカ",
       "source_folder": "〇佐野エリカ",
       "display_name": "佐野エリカ",
-      "profile_image": "",
+      "profile_image": "shooting_images/佐野エリカ/profile-91267d25179f9a4d.jpg",
       "shoot_count": 2,
       "last_shoot": "2026-10-04",
       "reading": "さのえりか",
@@ -2078,7 +2101,7 @@
       "name": "原つむぎ",
       "source_folder": "原つむぎ",
       "display_name": "原つむぎ",
-      "profile_image": "",
+      "profile_image": "shooting_images/原つむぎ/profile-27599bc48a079c13.jpg",
       "shoot_count": 2,
       "last_shoot": "2026-07-19",
       "reading": "はらつむぎ",
@@ -2265,7 +2288,7 @@
       "name": "和地つかさ",
       "source_folder": "和地つかさ",
       "display_name": "和地つかさ",
-      "profile_image": "",
+      "profile_image": "shooting_images/和地つかさ/profile-969325b945654a4e.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-19",
       "reading": "わちつかさ",
@@ -2505,7 +2528,8 @@
           "event": "近代麻雀水着祭2026 in 東京サマーランド_DAY2",
           "images": [
             "shooting_images/夏宮みずほ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
-            "shooting_images/夏宮みずほ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg"
+            "shooting_images/夏宮みずほ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg",
+            "shooting_images/夏宮みずほ/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -2560,7 +2584,11 @@
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/夏木のぞみ/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/夏木のぞみ/20261123_東京Lily_セッション/map_2.jpg",
+            "shooting_images/夏木のぞみ/20261123_東京Lily_セッション/map_3.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -2685,7 +2713,7 @@
         "グラビア"
       ],
       "achievements": [],
-      "birthdate": "",
+      "birthdate": "#VALUE!",
       "shoots": [
         {
           "folder": "20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～",
@@ -2696,7 +2724,8 @@
             "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_2.jpg",
             "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_3.jpg",
             "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_4.jpg",
-            "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_5.jpg"
+            "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_5.jpg",
+            "shooting_images/大城かえ/20261004_フレッシュ撮影会_フレッシュフェス2026 ～The FINAL～/map_6.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -2833,10 +2862,12 @@
       "profile_image": "",
       "shoot_count": 1,
       "last_shoot": "2026-11-19",
-      "reading": "",
-      "attributes": [],
+      "reading": "あまうめあり",
+      "attributes": [
+        "グラビア"
+      ],
       "achievements": [],
-      "birthdate": "",
+      "birthdate": "2026-05-10",
       "shoots": [
         {
           "folder": "20261119_フレッシュ撮影会_ｾｯｼｮﾝ_メタルヒロイン",
@@ -3272,7 +3303,8 @@
           "event": "近代麻雀水着祭2026 in 東京サマーランド_DAY2",
           "images": [
             "shooting_images/宝来こいの/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
-            "shooting_images/宝来こいの/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg"
+            "shooting_images/宝来こいの/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg",
+            "shooting_images/宝来こいの/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -3433,7 +3465,7 @@
       "name": "小坂田純奈",
       "source_folder": "小坂田純奈",
       "display_name": "小坂田純奈",
-      "profile_image": "",
+      "profile_image": "shooting_images/小坂田純奈/profile-acb55b564e16498e.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-19",
       "reading": "こさかだじゅんな",
@@ -3451,7 +3483,9 @@
             "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_1.jpg",
             "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_2.jpg",
             "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_3.jpg",
-            "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_4.jpg"
+            "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_4.jpg",
+            "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_5.jpg",
+            "shooting_images/小坂田純奈/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_6.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -3624,7 +3658,7 @@
       "name": "山田あい",
       "source_folder": "山田あい",
       "display_name": "山田あい",
-      "profile_image": "",
+      "profile_image": "shooting_images/山田あい/profile-d5b8917780da340f.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "やまだあい",
@@ -3639,7 +3673,8 @@
           "date": "2026-09-27",
           "event": "はなまる2026大プール撮影会",
           "images": [
-            "shooting_images/山田あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg"
+            "shooting_images/山田あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg",
+            "shooting_images/山田あい/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_2.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -3822,7 +3857,7 @@
       "name": "川村あい",
       "source_folder": "川村あい",
       "display_name": "川村あい",
-      "profile_image": "",
+      "profile_image": "shooting_images/川村あい/profile-0ee7941f4b5e98dc.jpg",
       "shoot_count": 2,
       "last_shoot": "2026-09-27",
       "reading": "かわむらあい",
@@ -3857,7 +3892,11 @@
             "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_1.jpg",
             "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg",
             "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_3.jpg",
-            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_4.jpg"
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_4.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_5.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_6.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_7.jpg",
+            "shooting_images/川村あい/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_8.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -4287,8 +4326,10 @@
       "profile_image": "",
       "shoot_count": 1,
       "last_shoot": "2026-11-19",
-      "reading": "",
-      "attributes": [],
+      "reading": "ひよりなの",
+      "attributes": [
+        "グラビア"
+      ],
       "achievements": [],
       "birthdate": "",
       "shoots": [
@@ -4415,8 +4456,10 @@
       "attributes": [
         "グラビア"
       ],
-      "achievements": [],
-      "birthdate": "",
+      "achievements": [
+        "RIZINガール2027"
+      ],
+      "birthdate": "1999-05-30",
       "shoots": [
         {
           "folder": "20261106_ﾌﾚｯｼｭ撮影会_セッション_dressy",
@@ -4705,7 +4748,10 @@
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/松下ひめの/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/松下ひめの/20261123_東京Lily_セッション/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -4986,7 +5032,7 @@
       "name": "桃白美沙",
       "source_folder": "桃白美沙",
       "display_name": "桃白美沙",
-      "profile_image": "",
+      "profile_image": "shooting_images/桃白美沙/profile-e9e3418ef9d16bef.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "ももしろみさ",
@@ -5497,7 +5543,7 @@
       "name": "水沢あお",
       "source_folder": "水沢あお",
       "display_name": "水沢あお",
-      "profile_image": "",
+      "profile_image": "shooting_images/水沢あお/profile-04a54dc7fed93742.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-18",
       "reading": "みずさわあお",
@@ -5514,7 +5560,10 @@
           "images": [
             "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_1.jpg",
             "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg",
-            "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_3.jpg"
+            "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_3.jpg",
+            "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_4.jpg",
+            "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_5.jpg",
+            "shooting_images/水沢あお/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_6.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -5713,7 +5762,7 @@
       "name": "河野亜季子",
       "source_folder": "河野亜季子",
       "display_name": "河野亜季子",
-      "profile_image": "",
+      "profile_image": "shooting_images/河野亜季子/profile-951f588bd5312d6e.jpg",
       "shoot_count": 3,
       "last_shoot": "2026-10-04",
       "reading": "こうのあきこ",
@@ -5747,9 +5796,18 @@
           "event": "フレッシュ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2",
           "images": [
             "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_1.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_10.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_11.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_12.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_13.jpg",
             "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_2.jpg",
             "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_3.jpg",
-            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_4.jpg"
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_4.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_5.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_6.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_7.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_8.jpg",
+            "shooting_images/河野亜季子/20260719_ﾌﾚｯｼｭ撮影会スペシャル大撮影会 ~城山SUMMER PARTY~ Day2/map_9.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -5776,7 +5834,7 @@
       "name": "波崎天結",
       "source_folder": "波崎天結",
       "display_name": "波崎天結",
-      "profile_image": "",
+      "profile_image": "shooting_images/波崎天結/profile-688d9334f0a471bb.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-06-28",
       "reading": "はざきあゆ",
@@ -6286,7 +6344,8 @@
           "event": "近代麻雀水着祭2026 in 東京サマーランド_DAY2",
           "images": [
             "shooting_images/田島怜華/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
-            "shooting_images/田島怜華/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg"
+            "shooting_images/田島怜華/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg",
+            "shooting_images/田島怜華/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -6659,7 +6718,8 @@
           "date": "2026-09-30",
           "event": "近代麻雀水着祭2026 in 東京サマーランド_DAY2",
           "images": [
-            "shooting_images/皆本しいね/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg"
+            "shooting_images/皆本しいね/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
+            "shooting_images/皆本しいね/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -6672,7 +6732,7 @@
       "name": "真田まこと",
       "source_folder": "真田まこと",
       "display_name": "真田まこと",
-      "profile_image": "",
+      "profile_image": "shooting_images/真田まこと/profile-88fb229b5733c9df.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-06-28",
       "reading": "さなだまこと",
@@ -6704,9 +6764,13 @@
       "profile_image": "",
       "shoot_count": 1,
       "last_shoot": "2026-11-19",
-      "reading": "",
-      "attributes": [],
-      "achievements": [],
+      "reading": "さなだみお",
+      "attributes": [
+        "グラビア"
+      ],
+      "achievements": [
+        "ミスアサヒ芸能2026セミファイナリスト"
+      ],
       "birthdate": "",
       "shoots": [
         {
@@ -6780,7 +6844,15 @@
           "folder": "20261219_クリスマス撮影会_Le Voyage",
           "date": "2026-12-19",
           "event": "クリスマス撮影会_Le Voyage",
-          "images": [],
+          "images": [
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_1.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_2.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_3.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_4.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_5.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_6.jpg",
+            "shooting_images/石原由希/20261219_クリスマス撮影会_Le Voyage/map_7.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7139,7 +7211,10 @@
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/秦綾/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/秦綾/20261123_東京Lily_セッション/map_2.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7267,10 +7342,12 @@
       "profile_image": "",
       "shoot_count": 2,
       "last_shoot": "2026-12-20",
-      "reading": "",
-      "attributes": [],
+      "reading": "ささもりるみ",
+      "attributes": [
+        "タレント"
+      ],
       "achievements": [],
-      "birthdate": "",
+      "birthdate": "1993-11-24",
       "shoots": [
         {
           "folder": "20261220_onedrop撮影会",
@@ -7293,7 +7370,12 @@
           "folder": "20261123_東京Lily_セッション",
           "date": "2026-11-23",
           "event": "東京Lily_セッション",
-          "images": [],
+          "images": [
+            "shooting_images/笹森瑠美/20261123_東京Lily_セッション/map_1.jpg",
+            "shooting_images/笹森瑠美/20261123_東京Lily_セッション/map_2.jpg",
+            "shooting_images/笹森瑠美/20261123_東京Lily_セッション/map_3.jpg",
+            "shooting_images/笹森瑠美/20261123_東京Lily_セッション/map_4.jpg"
+          ],
           "highlights": [],
           "private_images": [],
           "cheki_count": 0,
@@ -7305,7 +7387,7 @@
       "name": "篠宮なほ",
       "source_folder": "篠宮なほ",
       "display_name": "篠宮なほ",
-      "profile_image": "",
+      "profile_image": "shooting_images/篠宮なほ/profile-dd8124e162d16801.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-30",
       "reading": "しのみやなほ",
@@ -8014,7 +8096,7 @@
         "グラビア"
       ],
       "achievements": [
-        "ミスヤングチャンピオン2026準グランプリ"
+        "ミスヤングチャンピオン2026 準グランプリ"
       ],
       "birthdate": "",
       "shoots": [
@@ -8080,7 +8162,8 @@
           "event": "近代麻雀水着祭2026 in 東京サマーランド_DAY2",
           "images": [
             "shooting_images/藤田芽愛/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
-            "shooting_images/藤田芽愛/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg"
+            "shooting_images/藤田芽愛/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg",
+            "shooting_images/藤田芽愛/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -8795,7 +8878,7 @@
       "name": "香月杏珠",
       "source_folder": "香月杏珠",
       "display_name": "香月杏珠",
-      "profile_image": "",
+      "profile_image": "shooting_images/香月杏珠/profile-48f3e0792c23da15.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-07-18",
       "reading": "こうづきあんじゅ",
@@ -8811,7 +8894,13 @@
           "event": "GスタLEOHEX OFFICIAL COLLECTION",
           "images": [
             "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_1.jpg",
-            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg"
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_2.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_3.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_4.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_5.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_6.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_7.jpg",
+            "shooting_images/香月杏珠/20260718_GスタLEOHEX OFFICIAL COLLECTION/map_8.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -8927,7 +9016,7 @@
       "name": "高崎かなみ",
       "source_folder": "高崎かなみ",
       "display_name": "高崎かなみ",
-      "profile_image": "",
+      "profile_image": "shooting_images/高崎かなみ/profile-8bfbbbd4a688c605.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "たかさきかなみ",
@@ -9007,7 +9096,9 @@
           "images": [
             "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_1.jpg",
             "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_2.jpg",
-            "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg"
+            "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_3.jpg",
+            "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_4.jpg",
+            "shooting_images/鳴海空良/20260930_近代麻雀水着祭2026 in 東京サマーランド_DAY2/map_5.jpg"
           ],
           "highlights": [],
           "private_images": [],
@@ -9020,7 +9111,7 @@
       "name": "麻倉瑞季",
       "source_folder": "麻倉瑞季",
       "display_name": "麻倉瑞季",
-      "profile_image": "",
+      "profile_image": "shooting_images/麻倉瑞季/profile-5ea438521a2a6536.jpg",
       "shoot_count": 1,
       "last_shoot": "2026-09-27",
       "reading": "あさくらみずき",

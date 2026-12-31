@@ -42,6 +42,28 @@
 .shot-reading{font-size:12px!important;font-weight:500!important;line-height:1.3!important;color:#a6afbf!important;margin-bottom:3px!important;letter-spacing:0!important}
 
 /* OSHIMAP_BUDGET_V1 */
+/* OSHIMAP_SIMULATOR_V1 */
+#shotSort,#shotYear{text-align:center;text-align-last:center}
+.budget-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}
+.budget-modes button,.sim-hours button{min-width:0;min-height:44px;border:1px solid var(--line);background:#151d2a;color:var(--muted);border-radius:11px;font-weight:850;padding:9px 3px;touch-action:manipulation}
+.budget-modes button.active,.sim-hours button.active{background:#243b60;border-color:var(--accent);color:var(--text)}
+.sim-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.sim-inputs label{display:block;font-size:12px;font-weight:700;color:var(--muted)}
+.sim-inputs input{display:block;width:100%;margin-top:6px;font-size:16px;min-height:44px}
+.sim-hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:8px 0 16px}
+.sim-result{background:#161f2d;border:1px solid var(--line);border-radius:13px;padding:13px;margin-top:12px}
+.sim-result .budget-duo{margin-top:12px}
+.sim-result .budget-duo>div{background:#121722;padding:10px}
+.sim-result .budget-mini{overflow-wrap:anywhere}
+.sim-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px;font-variant-numeric:tabular-nums}
+.sim-table th,.sim-table td{padding:11px 3px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.sim-table th{color:var(--muted);font-size:11px;white-space:normal}
+.sim-table th:first-child,.sim-table td:first-child{text-align:center;width:14%}
+.sim-table th:nth-child(2){width:30%}
+.sim-table th:nth-child(3){width:24%}
+.sim-table tr.active{background:#243b60;color:var(--text)}
+.sim-note{font-size:12px;line-height:1.65;color:var(--muted);margin:12px 0 0}
+@media(max-width:360px){.sim-table{font-size:11px}.sim-table th,.sim-table td{padding-left:1px;padding-right:1px}.sim-result{padding:9px}.sim-result .budget-duo{gap:6px}.sim-result .budget-duo>div{padding:8px}}
 .venue-modes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
 .venue-modes button{border:1px solid var(--line);background:#151d2a;color:#aab6c7;border-radius:12px;padding:12px 5px;font-weight:850}
 .venue-modes button.active{background:#243b60;border-color:#6ea8ff;color:#fff}
@@ -205,10 +227,45 @@ function renderTimetable(){if(DATA.mode!=='rotation3')return `<div class="sectio
 /* OSHIMAP_BUDGET_V1 */
 let venueView='timetable';
 let budgetData=null,budgetEnvelope=null,budgetError='',budgetYear=null,budgetRemembering=false;
+let budgetMode='actual',simModels=10,simTargets=3,simHours=3;
+const SIM_CYCLE=80;
+const SIM_PRICES=[4400,8360,9900,13860,17820,18700,18700,18700];
+function simEstimate(hours,models,targets){
+ const turns=hours*60/SIM_CYCLE;
+ const target=turns*targets;
+ const price=SIM_PRICES[hours-1];
+ return {hours,price,turns,all:turns*models,target,cost:price/target,time:hours*60/target};
+}
+function simCount(value){return value.toLocaleString('ja-JP',{maximumFractionDigits:2})}
+function simMetric(label,value){return `<div><div class="budget-label">${label}</div><div class="budget-mini">${value}</div></div>`}
+function simResults(){
+ const r=simEstimate(simHours,simModels,simTargets);
+ const plan=r.hours>=6?'終日パック':r.hours>=3?'3時間パック'+(r.hours>3?'＋延長':''):'通常料金'+(r.hours>1?'＋延長':'');
+ return `<div class="sim-result" aria-live="polite"><div class="budget-label">参加予定料金（税込）</div><div class="budget-kpi">${moneyJPY(r.price)}</div><div class="budget-label">${plan}</div><div class="budget-duo">${simMetric('全出演枠（推定）',simCount(r.all)+'枠')}${simMetric('目当ての枠（推定）',simCount(r.target)+'枠')}${simMetric('1人あたりのターン',simCount(r.turns)+'回')}${simMetric('1時間あたり',moneyJPY(r.price/r.hours))}${simMetric('目当ての1枠単価',moneyJPY(r.cost))}${simMetric('1枠あたりの滞在時間',Math.round(r.time)+'分')}</div></div>
+ <h2 style="margin:20px 0 8px">滞在時間別比較</h2>
+ <table class="sim-table" aria-label="滞在時間別の料金と推定撮影効率"><thead><tr><th scope="col">時間</th><th scope="col">料金</th><th scope="col">目当ての枠</th><th scope="col">枠単価</th></tr></thead><tbody>${SIM_PRICES.map((_,i)=>{const a=simEstimate(i+1,simModels,simTargets);return `<tr class="${a.hours===simHours?'active':''}"><td>${a.hours}h</td><td>${moneyJPY(a.price)}</td><td>${simCount(a.target)}</td><td>${moneyJPY(a.cost)}</td></tr>`}).join('')}</tbody></table>`;
+}
+function renderSimulator(){
+ return `<div class="section"><h2>参加シミュレーター</h2><div class="budget-panel"><strong>フレッシュ撮影会</strong><div class="sim-inputs"><label for="simModels">出演モデル総数<input id="simModels" type="number" min="1" max="999" step="1" inputmode="numeric" value="${simModels}"></label><label for="simTargets">撮影したいモデル数<input id="simTargets" type="number" min="1" max="${simModels}" step="1" inputmode="numeric" value="${simTargets}"></label></div><div class="budget-label">滞在予定時間</div><div class="sim-hours">${SIM_PRICES.map((_,i)=>`<button type="button" data-sim-hours="${i+1}" class="${simHours===i+1?'active':''}" aria-pressed="${simHours===i+1}">${i+1}時間</button>`).join('')}</div><div id="simResults">${simResults()}</div><p class="sim-note">標準：撮影40分・休憩40分（80分周期）。1ターン＝1衣装枠と仮定。枠数は平均値のため小数になることがあります。順番待ち、出演の重複、衣装の変更有無は考慮しません。料金は登録時点の標準料金による目安です。</p><p class="sim-note">入力値は実績・予算データに反映されません。</p></div></div>`;
+}
+function bindSimulator(){
+ const models=document.querySelector('#simModels'),targets=document.querySelector('#simTargets'),results=document.querySelector('#simResults');
+ if(!models||!targets||!results)return;
+ const update=()=>{results.innerHTML=simResults()};
+ const valid=(input,max)=>{const v=input.valueAsNumber;return Number.isInteger(v)&&v>=1&&v<=max?v:null};
+ models.oninput=()=>{const n=valid(models,999);if(n===null)return;simModels=n;targets.max=String(n);if(simTargets>n){simTargets=n;targets.value=String(n)}update()};
+ targets.oninput=()=>{const n=valid(targets,simModels);if(n===null)return;simTargets=n;update()};
+ models.onchange=()=>{const n=Number(models.value);simModels=Number.isFinite(n)?Math.min(999,Math.max(1,Math.floor(n))):simModels;models.value=String(simModels);targets.max=String(simModels);if(simTargets>simModels){simTargets=simModels;targets.value=String(simTargets)}update()};
+ targets.onchange=()=>{const n=Number(targets.value);simTargets=Number.isFinite(n)?Math.min(simModels,Math.max(1,Math.floor(n))):simTargets;targets.value=String(simTargets);update()};
+ document.querySelectorAll('[data-sim-hours]').forEach(b=>b.onclick=()=>{simHours=Number(b.dataset.simHours);document.querySelectorAll('[data-sim-hours]').forEach(x=>{const active=Number(x.dataset.simHours)===simHours;x.classList.toggle('active',active);x.setAttribute('aria-pressed',String(active))});update()});
+}
 const moneyJPY=n=>'¥'+Math.round(Number(n)||0).toLocaleString('ja-JP');
 function renderVenue(){return `<div class="section"><h2>会場</h2><div class="venue-modes"><button data-venue-view="timetable" class="${venueView==='timetable'?'active':''}">時間割</button><button data-venue-view="map" class="${venueView==='map'?'active':''}">マップ</button></div></div>`+(venueView==='map'?renderMap():renderTimetable())}
 function budgetYears(){const years=new Set([new Date().getFullYear()]);for(const b of budgetData?.budgets||[])years.add(Number(b.year));for(const r of budgetData?.records||[])years.add(Number(String(r.date).slice(0,4)));return [...years].filter(y=>Number.isFinite(y)&&y>2000).sort((a,b)=>b-a)}
 function renderBudget(){
+ return `<div class="budget-modes" aria-label="予算メニュー"><button type="button" data-budget-mode="actual" class="${budgetMode==='actual'?'active':''}" aria-pressed="${budgetMode==='actual'}">支出実績</button><button type="button" data-budget-mode="sim" class="${budgetMode==='sim'?'active':''}" aria-pressed="${budgetMode==='sim'}">参加シミュレーター</button></div>`+(budgetMode==='sim'?renderSimulator():renderBudgetActual());
+}
+function renderBudgetActual(){
  if(!budgetData){return `<div class="section"><h2>予算</h2><div class="budget-panel"><strong>撮影費用（非公開）</strong><p class="subtle" style="margin:10px 0">Windowsの管理表からBATで更新した費用を表示します。金額は暗号化されています。</p><form id="budgetUnlockForm"><input id="budgetPassword" class="budget-password" type="password" autocomplete="current-password" placeholder="予算の解除パスワード" required><label class="budget-check"><input type="checkbox" id="budgetRemember" checked>このiPhoneで次回から入力を省略する</label><button class="budget-action" type="submit">予算を表示</button></form>${budgetRemembering?'<p class="subtle">保存済みの解除情報を確認中...</p>':''}${budgetError?`<div class="budget-error">${esc(budgetError)}</div>`:''}</div></div>`}
  const years=budgetYears();if(budgetYear===null||!years.includes(budgetYear))budgetYear=years.includes(new Date().getFullYear())?new Date().getFullYear():years[0];
  const recs=(budgetData.records||[]).filter(r=>String(r.date).startsWith(String(budgetYear)+'-')).sort((a,b)=>String(b.date).localeCompare(String(a.date))||String(a.event).localeCompare(String(b.event),'ja'));
@@ -228,9 +285,9 @@ async function storedBudgetKey(salt,mode='get',key=null){const db=await openBudg
 async function readBudgetEnvelope(){if(budgetEnvelope)return budgetEnvelope;const response=await fetch('budget_data.enc?ts='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('暗号化予算データがありません。WindowsでBATを実行して更新してください。');const env=await response.json();if(env.v!==1||env.alg!=='AES-256-GCM'||!env.salt||!env.iv||!env.data)throw new Error('予算ファイルの形式が異なります。');budgetEnvelope=env;return env}
 async function decryptBudget(key,env){const plaintext=await crypto.subtle.decrypt({name:'AES-GCM',iv:b64bytes(env.iv)},key,b64bytes(env.data));const result=JSON.parse(new TextDecoder().decode(plaintext));if(!Array.isArray(result.records)||!Array.isArray(result.budgets))throw Error('予算データの内容が不正です');return result}
 async function deriveBudgetKey(password,env){const pw=await crypto.subtle.importKey('raw',new TextEncoder().encode(password),'PBKDF2',false,['deriveKey']);return crypto.subtle.deriveKey({name:'PBKDF2',salt:b64bytes(env.salt),iterations:env.iterations||250000,hash:'SHA-256'},pw,{name:'AES-GCM',length:256},false,['decrypt'])}
-async function tryRestoreBudget(){if(budgetData||budgetRemembering||currentTab!=='budget')return;budgetRemembering=true;try{const env=await readBudgetEnvelope();const key=await storedBudgetKey(env.salt);if(key){try{budgetData=await decryptBudget(key,env);budgetYear=null;budgetError=''}catch(e){await storedBudgetKey(env.salt,'delete');budgetError='保存された解除情報が古くなりました。パスワードを入力してください。'}}}catch(e){budgetError=e.message||'保存済みの解除情報を利用できません。'}finally{budgetRemembering=false;render()}}
-async function unlockBudget(password,remember){budgetError='';try{const env=await readBudgetEnvelope();const key=await deriveBudgetKey(password,env);const data=await decryptBudget(key,env);budgetData=data;budgetYear=null;if(remember){try{await storedBudgetKey(env.salt,'put',key)}catch(e){budgetError='表示できましたが、解除情報を端末に保存できませんでした。'}}else{try{await storedBudgetKey(env.salt,'delete')}catch(_){}}}catch(e){budgetError=e.message?.includes('予算')?e.message:'パスワードが違うか、予算データを読み込めませんでした。'}render()}
-function bindBudget(){const sel=document.querySelector('#budgetYearSelect');if(sel)sel.onchange=e=>{budgetYear=Number(e.target.value);render()};const form=document.querySelector('#budgetUnlockForm');if(form)form.onsubmit=e=>{e.preventDefault();const pw=document.querySelector('#budgetPassword')?.value||'';const rem=!!document.querySelector('#budgetRemember')?.checked;void unlockBudget(pw,rem)}}
+async function tryRestoreBudget(){if(budgetData||budgetRemembering||currentTab!=='budget'||budgetMode!=='actual')return;budgetRemembering=true;try{const env=await readBudgetEnvelope();const key=await storedBudgetKey(env.salt);if(key){try{budgetData=await decryptBudget(key,env);budgetYear=null;budgetError=''}catch(e){await storedBudgetKey(env.salt,'delete');budgetError='保存された解除情報が古くなりました。パスワードを入力してください。'}}}catch(e){budgetError=e.message||'保存済みの解除情報を利用できません。'}finally{budgetRemembering=false;if(currentTab==='budget'&&budgetMode==='actual')render()}}
+async function unlockBudget(password,remember){budgetError='';try{const env=await readBudgetEnvelope();const key=await deriveBudgetKey(password,env);const data=await decryptBudget(key,env);budgetData=data;budgetYear=null;if(remember){try{await storedBudgetKey(env.salt,'put',key)}catch(e){budgetError='表示できましたが、解除情報を端末に保存できませんでした。'}}else{try{await storedBudgetKey(env.salt,'delete')}catch(_){}}}catch(e){budgetError=e.message?.includes('予算')?e.message:'パスワードが違うか、予算データを読み込めませんでした。'}if(currentTab==='budget'&&budgetMode==='actual')render()}
+function bindBudget(){document.querySelectorAll('[data-budget-mode]').forEach(b=>b.onclick=()=>{budgetMode=b.dataset.budgetMode;render();if(budgetMode==='actual')void tryRestoreBudget();saveViewState()});bindSimulator();const sel=document.querySelector('#budgetYearSelect');if(sel)sel.onchange=e=>{budgetYear=Number(e.target.value);render()};const form=document.querySelector('#budgetUnlockForm');if(form)form.onsubmit=e=>{e.preventDefault();const pw=document.querySelector('#budgetPassword')?.value||'';const rem=!!document.querySelector('#budgetRemember')?.checked;void unlockBudget(pw,rem)}}
 function bindVenue(){document.querySelectorAll('[data-venue-view]').forEach(b=>b.onclick=()=>{venueView=b.dataset.venueView;render();saveViewState()})}
 
 function updateHeader(){const sel=document.querySelector('#eventSelect');sel.innerHTML=EVENTS.map((e,i)=>`<option value="${i}">${esc(e.event.displayDate||e.event.date)}｜${esc(eventDisplayName(e.event.title))}</option>`).join('');sel.value=String(EVENTS.indexOf(DATA));document.querySelector('#eventMeta').textContent=`${DATA.event.date||''}　${DATA.event.venue||''}`;document.querySelector('#timeInput').value=selectedTime}
@@ -253,7 +310,7 @@ function captureViewState(){
  const openEvent=document.querySelector('.shot-event.open');
  const openHistory=document.querySelector('.event-history-card.open');
  const openModel=document.querySelector('.event-model-row.open');
- return {tab:currentTab,venueView,shotMode,shotSection,shotQuery,shotSort,shotYear,shotAttribute,shotTag,
+ return {tab:currentTab,venueView,budgetMode,shotMode,shotSection,shotQuery,shotSort,shotYear,shotAttribute,shotTag,
    scrollY:Math.round(window.scrollY),openCardIndex:openCard?[...document.querySelectorAll('.shot-card')].indexOf(openCard):-1,
    openEventIndex:openCard&&openEvent?[...openCard.querySelectorAll('.shot-event')].indexOf(openEvent):-1,
    openHistoryIndex:openHistory?[...document.querySelectorAll('.event-history-card')].indexOf(openHistory):-1,
@@ -269,6 +326,7 @@ function restoreViewState(){
  if(!st||!['now','people','favorites','shot','map','timetable','venue','budget'].includes(st.tab))return;
  viewRestoring=true;
  currentTab=st.tab==='map'||st.tab==='timetable'?'venue':st.tab;
+ budgetMode=st.budgetMode==='sim'?'sim':'actual';
  venueView=st.tab==='map'?'map':(st.venueView==='map'?'map':'timetable');
  shotMode=['model','event'].includes(st.shotMode)?st.shotMode:'model';
  shotSection=['history','highlight'].includes(st.shotSection)?st.shotSection:'history';
@@ -319,6 +377,6 @@ window.addEventListener('scroll',()=>{updateTopButton();scheduleViewSave()},{pas
 window.addEventListener('pagehide',saveViewState);
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveViewState()});
 document.addEventListener('click',e=>{
- if(e.target.closest('[data-shot-toggle],[data-shot-event-toggle],[data-event-history-toggle],[data-event-model-toggle],[data-tab],[data-shot-mode],[data-shot-section]'))setTimeout(saveViewState,0);
+ if(e.target.closest('[data-budget-mode],[data-shot-toggle],[data-shot-event-toggle],[data-event-history-toggle],[data-event-model-toggle],[data-tab],[data-shot-mode],[data-shot-section]'))setTimeout(saveViewState,0);
 },false);
 </script></body></html>
