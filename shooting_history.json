@@ -1,8 +1,8 @@
 {
-  "app_version": "20261231112321",
+  "app_version": "20261231121240",
   "model_count": 257,
-  "updated_at": "2026-12-31T11:23:21+09:00",
-  "updated_display": "2026/12/31 11:23",
+  "updated_at": "2026-12-31T12:12:40+09:00",
+  "updated_display": "2026/12/31 12:12",
   "models": [
     {
       "name": "ALOHA",
@@ -2457,7 +2457,8 @@
           "date": "2026-09-27",
           "event": "はなまる2026大プール撮影会",
           "images": [
-            "shooting_images/堀みなみ/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg"
+            "shooting_images/堀みなみ/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_1.jpg",
+            "shooting_images/堀みなみ/20260927_はなまる2026大ﾌﾟｰﾙ撮影会/map_2.jpg"
           ],
           "highlights": [],
           "private_images": [],
